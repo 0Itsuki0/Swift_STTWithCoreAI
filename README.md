@@ -7,8 +7,8 @@ For more details, please refer to my blog
 
 # Set up
 
-To be able to run the demo, we will first need to add a `.aimode` to the `Model`
-folder.
+To be able to run the demo, we will first need to add a `.aimode` to the
+[`Model`](./STTWithCoreAI/Model/) folder.
 
 To create the `aimodel` file,
 
@@ -28,6 +28,6 @@ uv run models/whisper/export.py
 
 3. This should give us a `whisper-large-v3-turbo_float32.aimodel` under the
    `export` folder within the `coreai-models` directory . Copy that to the
-   `Models` folder.
+   [`Model`](./STTWithCoreAI/Model/) folder.
 
 ![](./demo.png)
