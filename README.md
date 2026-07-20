@@ -3,7 +3,7 @@
 A demo of using the CoreAI framework (OS 27+) for on-device Speech to text.
 
 For more details, please refer to my blog
-[Swift: Dive into On-Device STT With CoreAI (Whisper)]()
+[Swift: Dive into On-Device STT With CoreAI (Whisper)](https://medium.com/@itsuki.enjoy/swift-dive-into-on-device-stt-with-coreai-whisper-734d35f3388b)
 
 # Set up
 
